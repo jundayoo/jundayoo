@@ -30,7 +30,7 @@ Flutter でスマホアプリ、Godot でゲームを作り、AI エージェン
 #### 🛠 作ったツール
 
 - [**roblox-studio-ultimate-mcp**](https://github.com/jundayoo/roblox-studio-ultimate-mcp) — Roblox Studio を AI から操作する MCP サーバー（ツール 41 個）
-- **flutter_claude_dev** — Flutter アプリの画面・ログ・操作を AI エージェントに渡して、実装からテストまで回す開発用パッケージ
+- [**flutter_claude_dev**](https://github.com/jundayoo/flutter_claude_dev) — Flutter アプリの画面・ログ・操作を AI エージェントに渡して、実装からテストまで回す開発用パッケージ
 
 #### 🧰 使っている技術
 
